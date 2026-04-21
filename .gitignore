@@ -1,0 +1,93 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment Variables (contains API keys!)
+.env
+.env.local
+
+# Vector Database (generated, can be rebuilt)
+vector_db/index.faiss
+vector_db/index.pkl
+vector_db/bm25/
+vector_db/knowledge_graph.json
+vector_db/structured_data.db
+
+# Evaluation results (generated)
+evaluation/ab_evaluation_results.xlsx
+evaluation/ab_evaluation_detailed.json
+evaluation/all_chunks_reference.xlsx
+evaluation/chunk_matching_*.txt
+evaluation/*_log.txt
+evaluation/*_debug.txt
+evaluation/verify*.txt
+evaluation/test_*.txt
+evaluation/col_debug.txt
+evaluation/debug_gt.txt
+evaluation/gt_verify.json
+evaluation/final_*.txt
+evaluation/fix_*.txt
+
+# Temporary files
+*.tmp
+*.temp
+error_output.txt
+debug_*.txt
+fix_*.py
+test_*.py
+run_*.py
+check_*.py
+show_*.py
+update_*.py
+col_*.py
+verify*.py
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/
+
+# Excel lock files
+~$*
+
+# Logs
+*.log
+
+# Debug output files (from 2>&1 redirects)
+error_output.txt
+debug_*.txt
+fix_results.py

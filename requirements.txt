@@ -1,0 +1,43 @@
+# Core Framework
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-core==0.1.52
+langchain-openai==0.1.6
+langchain-huggingface==0.0.3
+
+# Vector Database & Search
+faiss-cpu==1.8.0
+rank-bm25==0.2.2
+
+# Embeddings
+sentence-transformers==2.7.0
+transformers==4.40.0
+huggingface-hub==0.23.0
+
+# LLM (Alibaba Cloud DashScope)
+dashscope==1.17.0
+openai>=1.0.0
+
+# Document Processing
+pypdf==4.2.0
+pdfplumber==0.10.3
+python-docx==1.1.2
+openpyxl==3.1.2
+pandas==2.1.4
+jieba==0.42.1
+
+# Tokenization
+tiktoken==0.6.0
+
+# Web Framework
+streamlit>=1.30.0
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Utilities
+requests==2.31.0
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# Optional: For experimental features
+langchain-experimental>=0.0.60
